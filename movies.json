@@ -1,15 +1,15 @@
 {
   "app_version": 1,
-  "telegram_url": "https://t.me",
+  "telegram_url": "https://t.me/uzkino_tv_official",
   "ad_enabled": false,
-  "ad_video_url": "https://googleapis.com",
+  "ad_video_url": "https://media.w3.org/2010/05/video/movie_300.mp4",
   "movies": [
     {
       "id": 1,
       "title": "Қалқон: Сўнгги жанг (Ўзбек тилида)",
       "genre": "Жангари",
-      "poster": "https://tmdb.org",
-      "video_url": "https://googleapis.com"
+      "poster": "",
+      "video_url": "https://media.w3.org/2010/05/sintel/trailer.mp4"
     }
   ]
 }
