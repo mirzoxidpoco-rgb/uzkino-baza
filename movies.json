@@ -1,0 +1,15 @@
+{
+  "app_version": 1,
+  "telegram_url": "https://t.me",
+  "ad_enabled": false,
+  "ad_video_url": "https://googleapis.com",
+  "movies": [
+    {
+      "id": 1,
+      "title": "Қалқон: Сўнгги жанг (Ўзбек тилида)",
+      "genre": "Жангари",
+      "poster": "https://tmdb.org",
+      "video_url": "https://googleapis.com"
+    }
+  ]
+}
