@@ -5,6 +5,14 @@
   "ad_video_url": "https://media.w3.org/2010/05/video/movie_300.mp4",
   "movies": [
     {
+      "title": "Film Nomi: Qargish tekkan go'zallik",
+      "genre": "Davlati: AQSH",
+      "video_url": "https://uzkino-link.onrender.com/watch/34.mp4",
+      "poster": "",
+      "tg_msg": 34,
+      "id": 3
+    },
+    {
       "title": "Форсаж 10 (Ўзбек тилида)",
       "genre": "Жангари",
       "video_url": "https://test-videos.co.uk/vids/bigbuckbunny/mp4/h264/720/Big_Buck_Bunny_720_10s_5MB.mp4",
