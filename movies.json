@@ -5,6 +5,14 @@
   "ad_video_url": "https://media.w3.org/2010/05/video/movie_300.mp4",
   "movies": [
     {
+      "title": "Форсаж 10 (Ўзбек тилида)",
+      "genre": "Жангари",
+      "video_url": "https://test-videos.co.uk/vids/bigbuckbunny/mp4/h264/720/Big_Buck_Bunny_720_10s_5MB.mp4",
+      "poster": "https://raw.githubusercontent.com/mirzoxidpoco-rgb/uzkino-baza/main/posters/12-fc80fdaf.jpg",
+      "tg_msg": 12,
+      "id": 2
+    },
+    {
       "id": 1,
       "title": "Қалқон: Сўнгги жанг (Ўзбек тилида)",
       "genre": "Жангари",
