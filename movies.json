@@ -5,14 +5,6 @@
   "ad_video_url": "https://media.w3.org/2010/05/video/movie_300.mp4",
   "movies": [
     {
-      "title": "Форсаж 10 (Ўзбек тилида)",
-      "genre": "Жангари",
-      "video_url": "https://commondatastorage.googleapis.com/gtv-videos-bucket/sample/ElephantsDream.mp4",
-      "poster": "https://raw.githubusercontent.com/mirzoxidpoco-rgb/uzkino-baza/main/posters/11-fc80fdaf.jpg",
-      "tg_msg": 11,
-      "id": 2
-    },
-    {
       "id": 1,
       "title": "Қалқон: Сўнгги жанг (Ўзбек тилида)",
       "genre": "Жангари",
