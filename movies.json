@@ -5,6 +5,14 @@
   "ad_video_url": "https://media.w3.org/2010/05/video/movie_300.mp4",
   "movies": [
     {
+      "title": "Puling bo'lsa (o'zbek film)",
+      "genre": "➖➖➖➖➖➖➖",
+      "video_url": "https://uzkino-link.onrender.com/watch/38.mp4",
+      "poster": "https://uzkino-link.onrender.com/poster/38.jpg",
+      "tg_msg": 38,
+      "id": 5
+    },
+    {
       "title": "Men terrorchi emasman (o'zbek film)",
       "genre": "➖➖➖➖➖➖➖",
       "video_url": "https://uzkino-link.onrender.com/watch/36.mp4",
